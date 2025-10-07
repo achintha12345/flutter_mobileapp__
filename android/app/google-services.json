@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "577299849951",
+    "project_id": "easy-mart-94065",
+    "storage_bucket": "easy-mart-94065.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:577299849951:android:d5d7c3dc10e51020d7ff6a",
+        "android_client_info": {
+          "package_name": "com.example.ezy_mart"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCHvTFTwh4u28kqKe7VRnwqc0tfmHTzKTI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
